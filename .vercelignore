@@ -1,0 +1,15 @@
+node_modules
+.env
+.env.local
+.env.production.local
+.env.development.local
+prisma/dev.db
+.next
+out
+dist
+*.log
+.DS_Store
+Thumbs.db
+deploy-*.bat
+corrigir-*.bat
+variaveis-*.bat
